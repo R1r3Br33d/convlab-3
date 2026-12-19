@@ -66,6 +66,17 @@ docker run -dit convlab
 docker exec -it CONTAINER_ID bash
 ```
 
+### Using GitHub Codespaces
+
+Create a Codespace from the repository. In its terminal, install ConvLab-3 and start the dialog service so Codespaces can forward its port:
+
+```bash
+python -m pip install -e .
+CONVLAB_HOST=0.0.0.0 python convlab/deploy/run.py
+```
+
+Open the forwarded port 8787 and visit `/dialog`.
+
 ## Tutorials
 
 - [Getting Started](https://github.com/ConvLab/ConvLab-3/blob/master/tutorials/Getting_Started.ipynb) (Have a try on [Colab](https://colab.research.google.com/github/ConvLab/ConvLab-3/blob/master/tutorials/Getting_Started.ipynb)!)
